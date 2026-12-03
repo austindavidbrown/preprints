@@ -16,7 +16,7 @@ Austin Brown. *Preprint*, November 2026.
 
 > **Status.** A Lean proof is provided. The result has not yet been fully verified by a human.
 >
-> **Note.** This was generated with nontrivial human input. It is unclear whether GPT would have solved this on its own. The Lean code can possibly be considered the solution, and I believe this is worth a proper writeup.
+> **Note.** This was generated with nontrivial human input. It is unclear whether GPT would have solved this on its own. The Lean code can possibly be considered the solution, and I hope to give this a proper writeup.
 
 <details>
 <summary>BibTeX</summary>
